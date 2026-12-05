@@ -309,3 +309,128 @@ notfound:
   title: "Page not found"
   body: "This page isn’t here. The addendum is."
   cta: "Go to the addendum"
+
+influence:
+  kicker: "Influence"
+  title: "Where the ideas come from."
+  intro: >-
+    Almost nothing here is new. The addendum borrows its parts from teams and
+    authors who learned them the hard way. What it adds is a claim about the
+    order of things: once AI makes building cheap, time with users becomes the
+    scarce part of a Sprint, so the Sprint should be organized around it.
+  table_title: "What the addendum borrows"
+  col_from: "Borrowed from"
+  col_takes: "What the addendum takes"
+  col_where: "Where it shows up"
+  rows:
+    - k: "Lean Startup"
+      by: "Eric Ries"
+      takes: "The build, measure, learn loop and validated learning: put something small in front of real users and find out whether the assumption held."
+      where: "Sprint length"
+      to: "length"
+    - k: "Outcome-focused product management"
+      by: "Josh Seiden, Marty Cagan"
+      takes: "Judge work by the change it causes in user behavior and in the business, not by how much was shipped."
+      where: "Addition 1: the Sprint Goal as a business outcome"
+      to: "addition-1"
+    - k: "The Agile Manifesto"
+      by: "2001"
+      takes: "“Business people and developers must work together daily throughout the project.” No proxy in between."
+      where: "Addition 2: the proxy or scribe Product Owner"
+      to: "addition-2"
+    - k: "Lean product development"
+      by: "Donald Reinertsen"
+      takes: "Batch size and queues: big batches delay feedback and hide problems, so the cure is small batches that reach the next stage quickly."
+      where: "The risk: nine items, three reviewed"
+      to: "risk"
+    - k: "Continuous Delivery"
+      by: "Jez Humble, David Farley"
+      takes: "Every change that passes the pipeline can be released, so updates reach users when they are ready, not when a review date arrives."
+      where: "Addition 3: updates reach users early"
+      to: "addition-3"
+    - k: "Extreme Programming"
+      by: "Kent Beck"
+      takes: "Automated tests and continuous integration as the habit that keeps constant change safe."
+      where: "Addition 4: the safety net"
+      to: "addition-4"
+    - k: "DevOps research"
+      by: "Nicole Forsgren, Jez Humble, Gene Kim"
+      takes: "Fast teams are measured by how safely they ship: small changes, monitoring, and quick recovery when something breaks."
+      where: "Addition 4: the safety net"
+      to: "addition-4"
+  note: >-
+    Scrum is missing from this list on purpose. The addendum sits inside Scrum
+    and quotes the Scrum Guide word for word, so Scrum is the frame, not an
+    influence.
+  cite_note: "Each book is cited for the idea named, not as an endorsement of this addendum."
+  sources: "Sources"
+
+h2h:
+  kicker: "Head-to-head"
+  title: "How it compares with other ways of working with AI."
+  intro: >-
+    Every approach accepts that AI changes the pace. They differ on where they
+    put the human: in the spec, in the cadence, in the org chart, or with real
+    users.
+  sg:
+    title: "Scrum’s own answer: Jocham and Sutherland"
+    lead: >-
+      The closest comparison is also the most official. “AI and Scrum” is an
+      evidence-informed guide by Ralph Jocham and Jeff Sutherland, part of the
+      Scrum Guide Expansion Pack (v2026.1, January 2026). Its answer is to keep
+      Scrum and strengthen it.
+    takes_label: "What the guide says"
+    takes:
+      - lead: "AI amplifies the process it finds."
+        body: "Good Scrum gets amplified, and so do weak direction and weak quality. Running faster with a broken compass only gets you lost sooner."
+      - lead: "Speed is not value."
+        body: "The main risk is the feature factory: building the wrong things faster. AI does not guarantee outcomes."
+      - lead: "Measure outcomes, not output."
+        body: "Two steering tools: a Definition of Output Done and a Definition of Outcome Done."
+      - lead: "Humans stay accountable."
+        body: "AI is a junior collaborator whose output is never accepted on trust. Specification by Example and a tight test harness make its work verifiable."
+      - lead: "The Product Owner becomes a cognitive orchestrator."
+        body: "The Product Owner sets goals, context and constraints for the AI. Developers curate quality and design instead of generating code."
+      - lead: "Treat AI as an experiment."
+        body: "Test each integration in small Sprints and watch outcomes, not release counts."
+    quotes:
+      - text: "AI may recommend, but humans decide."
+      - text: "risk building a lot of software that misses the mark, only faster"
+      - text: "The worst mistake in this fast-moving area is to do nothing."
+    quote_source: "Jocham and Sutherland · AI and Scrum"
+    agree_title: "Where the addendum agrees"
+    agree:
+      - "Outcomes over output. A Sprint Goal stated as a business outcome is the same instinct as the Definition of Outcome Done."
+      - "Speed without direction fails the same way. The guide says “only faster”. The addendum says Waterfall, only faster."
+      - "A real, empowered Product Owner, and a safety net for AI output: tests, verification and human accountability."
+    differ_title: "Where it differs"
+    differ:
+      - "Scope. The guide is about adopting AI across an organization: assurance, decision rights, value streams. The addendum is four practices inside the Sprint."
+      - "Stance on the Guide. The guide takes the view that Scrum is mutable, while the 2020 Scrum Guide considers it immutable. The addendum changes nothing in the Scrum Guide. It adds inside it, checked word for word."
+      - "The freed-up time. The addendum says where it should go: more rounds with users inside a full-length Sprint. That is why it argues against shortening the Sprint."
+  others_title: "Other AI-era approaches"
+  table_title: "Other AI-era approaches compared"
+  col_name: "Approach"
+  col_answer: "Its answer to AI speed"
+  col_diff: "Where the addendum differs"
+  rows:
+    - id: race
+      k: "RACE Programming"
+      by: "First Line Software"
+      answer: "Remove ambiguity upstream. A Team Principal owns vision and business decisions. A Pit Wall validates with customers and writes executable specs, in weekly Stints."
+      diff: "RACE validates before the build, in the spec. The addendum validates after it: AI builds fast enough that the cheaper test is to put working software in front of users and rebuild. Both give business decisions to one accountable person."
+    - id: aidlc
+      k: "AI-DLC"
+      by: "AWS"
+      answer: "Shorter cycles. “Bolts” of hours or days replace Sprints."
+      diff: "The opposite on cadence. The addendum argues the scarce thing is rounds with users, so a shorter cycle fits fewer of them and the review slides back to timeline talk. Keep the Sprint, and fill it with rounds with users."
+    - id: quantum
+      k: "Quantum Agile"
+      by: "Codewave"
+      answer: "Continuous SENSE, BUILD and REALIZE loops, built on organizational principles."
+      diff: "New loops and new vocabulary. The addendum keeps Scrum’s events, accountabilities and artifacts unchanged and adds four practices, each checked against the Scrum Guide."
+  note: >-
+    These are one author’s summaries of each approach’s public material. This
+    addendum is an independent proposal, not endorsed by the authors named
+    here.
+  sources: "Sources"

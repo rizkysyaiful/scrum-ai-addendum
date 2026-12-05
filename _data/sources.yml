@@ -1,0 +1,28 @@
+# External sources for the Influence and Head-to-head sections.
+# Language-neutral: titles are proper names, so both languages share this file.
+sgep: "https://scrumexpansion.org/ai-and-scrum/"
+race: "https://firstlinesoftware.com/blog/ai-native-software-organizations-a-cto-perspective/"
+aidlc: "https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/"
+quantum: "https://ai-startups.dealroom.co/news/feed/codewave-trademarks-quantum-agile-india-s-first-ai-native-software-development-framework"
+
+influence:
+  - label: "Eric Ries, The Lean Startup (2011)"
+  - label: "Josh Seiden, Outcomes Over Output (2019); Marty Cagan, Inspired (2017)"
+  - label: "Principles behind the Agile Manifesto (2001)"
+    url: "https://agilemanifesto.org/principles.html"
+  - label: "Donald Reinertsen, The Principles of Product Development Flow (2009)"
+  - label: "Jez Humble and David Farley, Continuous Delivery (2010)"
+    url: "https://continuousdelivery.com/"
+  - label: "Kent Beck, Extreme Programming Explained (1999)"
+  - label: "Nicole Forsgren, Jez Humble and Gene Kim, Accelerate (2018); DORA research"
+    url: "https://dora.dev/"
+
+h2h:
+  - label: "Ralph Jocham and Jeff Sutherland: AI and Scrum, Scrum Guide Expansion Pack (v2026.1, January 2026)"
+    url: "https://scrumexpansion.org/ai-and-scrum/"
+  - label: "First Line Software: From AI Assistants to AI Organizations, on RACE Programming"
+    url: "https://firstlinesoftware.com/blog/ai-native-software-organizations-a-cto-perspective/"
+  - label: "AWS: AI-Driven Development Life Cycle"
+    url: "https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/"
+  - label: "Dealroom: Codewave trademarks Quantum Agile"
+    url: "https://ai-startups.dealroom.co/news/feed/codewave-trademarks-quantum-agile-india-s-first-ai-native-software-development-framework"

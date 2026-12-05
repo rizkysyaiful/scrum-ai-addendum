@@ -334,3 +334,134 @@ notfound:
   title: "Halaman tidak ditemukan"
   body: "Halaman ini tidak ada. Adendumnya ada."
   cta: "Ke halaman adendum"
+
+influence:
+  kicker: "Pengaruh"
+  title: "Dari mana ide-ide ini berasal."
+  intro: >-
+    Hampir tidak ada yang benar-benar baru di sini. Proposal ini meminjam
+    bagian-bagiannya dari para praktisi dan penulis yang sudah lebih dulu
+    belajar lewat pengalaman. Yang ditambahkan adalah klaim soal urutannya:
+    begitu AI membuat development jadi murah, waktu bersama pengguna menjadi
+    bagian paling langka di dalam Sprint, jadi Sprint sebaiknya disusun di
+    sekitar waktu itu.
+  table_title: "Apa saja yang dipinjam proposal ini"
+  col_from: "Dipinjam dari"
+  col_takes: "Yang diambil proposal ini"
+  col_where: "Muncul di"
+  rows:
+    - k: "Lean Startup"
+      by: "Eric Ries"
+      takes: "Siklus build, measure, learn dan validated learning: taruh sesuatu yang kecil di depan pengguna sungguhan, lalu cari tahu apakah asumsinya benar."
+      where: "Panjang Sprint"
+      to: "length"
+    - k: "Product management berfokus outcome"
+      by: "Josh Seiden, Marty Cagan"
+      takes: "Nilai pekerjaan dari perubahan yang ia timbulkan pada perilaku pengguna dan bisnis, bukan dari seberapa banyak yang dirilis."
+      where: "Tambahan 1: Sprint Goal sebagai business outcome"
+      to: "addition-1"
+    - k: "Agile Manifesto"
+      by: "2001"
+      takes: "“Business people and developers must work together daily throughout the project.” Tanpa perantara di antaranya."
+      where: "Tambahan 2: Product Owner yang hanya menjadi proxy atau penulis tiket"
+      to: "addition-2"
+    - k: "Lean product development"
+      by: "Donald Reinertsen"
+      takes: "Batch size dan antrean: batch besar menunda feedback dan menyembunyikan masalah, jadi obatnya adalah batch kecil yang cepat sampai ke tahap berikutnya."
+      where: "Risiko: sembilan item, hanya tiga yang di-review"
+      to: "risk"
+    - k: "Continuous Delivery"
+      by: "Jez Humble, David Farley"
+      takes: "Setiap perubahan yang lolos pipeline bisa dirilis, sehingga update sampai ke pengguna begitu siap, tidak menunggu tanggal review."
+      where: "Tambahan 3: update secepatnya sampai ke pengguna"
+      to: "addition-3"
+    - k: "Extreme Programming"
+      by: "Kent Beck"
+      takes: "Automated test dan continuous integration sebagai kebiasaan yang menjaga perubahan terus-menerus tetap aman."
+      where: "Tambahan 4: jaring pengaman teknis"
+      to: "addition-4"
+    - k: "Riset DevOps"
+      by: "Nicole Forsgren, Jez Humble, Gene Kim"
+      takes: "Tim yang cepat diukur dari seberapa aman mereka merilis: perubahan kecil, monitoring, dan pemulihan cepat saat ada yang rusak."
+      where: "Tambahan 4: jaring pengaman teknis"
+      to: "addition-4"
+  note: >-
+    Scrum sengaja tidak masuk daftar ini. Proposal ini berada di dalam Scrum
+    dan mengutip Scrum Guide kata demi kata, jadi Scrum adalah kerangkanya,
+    bukan salah satu pengaruhnya.
+  cite_note: "Setiap buku dikutip hanya untuk ide yang disebutkan, bukan sebagai dukungan terhadap proposal ini."
+  sources: "Sumber"
+
+h2h:
+  kicker: "Head-to-head"
+  title: "Bagaimana perbandingannya dengan cara kerja AI lainnya."
+  intro: >-
+    Semua pendekatan sepakat bahwa AI mengubah kecepatan kerja. Bedanya ada di
+    tempat mereka menaruh manusia: di spesifikasi, di ritme kerja, di bagan
+    organisasi, atau bersama pengguna sungguhan.
+  sg:
+    title: "Jawaban dari Scrum sendiri: Jocham dan Sutherland"
+    lead: >-
+      Pembanding terdekat sekaligus yang paling resmi. “AI and Scrum” adalah
+      panduan berbasis bukti dari Ralph Jocham dan Jeff Sutherland, bagian dari
+      Scrum Guide Expansion Pack (v2026.1, Januari 2026). Jawabannya: tetap
+      pakai Scrum, lalu perkuat.
+    takes_label: "Isi panduan tersebut"
+    takes:
+      - lead: "AI memperbesar proses yang sudah ada."
+        body: "Scrum yang baik ikut diperbesar, begitu juga arah yang lemah dan kualitas yang lemah. Berlari lebih cepat dengan kompas rusak hanya membuat tersesat lebih cepat."
+      - lead: "Kecepatan bukan nilai."
+        body: "Risiko utamanya adalah feature factory: membangun hal yang salah dengan lebih cepat. AI tidak menjamin outcome."
+      - lead: "Ukur outcome, bukan output."
+        body: "Ada dua alat kemudi: Definition of Output Done dan Definition of Outcome Done."
+      - lead: "Manusia tetap bertanggung jawab."
+        body: "AI diperlakukan seperti kolaborator junior yang hasil kerjanya tidak pernah diterima begitu saja. Specification by Example dan test harness yang ketat membuat hasil kerjanya bisa diverifikasi."
+      - lead: "Product Owner menjadi cognitive orchestrator."
+        body: "Product Owner menetapkan tujuan, konteks, dan batasan untuk AI. Developers menjaga kualitas dan desain, bukan sekadar menghasilkan kode."
+      - lead: "Perlakukan AI sebagai eksperimen."
+        body: "Uji setiap integrasi dalam Sprint yang kecil, dan perhatikan outcome, bukan jumlah rilis."
+    quotes:
+      - text: "AI may recommend, but humans decide."
+        gloss: "AI boleh memberi rekomendasi, tapi manusia yang memutuskan."
+      - text: "risk building a lot of software that misses the mark, only faster"
+        gloss: "berisiko membangun banyak software yang meleset dari sasaran, hanya saja lebih cepat."
+      - text: "The worst mistake in this fast-moving area is to do nothing."
+        gloss: "Kesalahan terburuk di bidang yang bergerak cepat ini adalah tidak berbuat apa-apa."
+    quote_source: "Jocham dan Sutherland · AI and Scrum"
+    gloss_label: "Terjemahan bebas"
+    agree_title: "Di mana proposal ini sepakat"
+    agree:
+      - "Outcome di atas output. Sprint Goal yang ditulis sebagai business outcome punya naluri yang sama dengan Definition of Outcome Done."
+      - "Kecepatan tanpa arah gagal dengan cara yang sama. Panduan itu menyebutnya “only faster”. Proposal ini menyebutnya Waterfall, hanya lebih cepat."
+      - "Product Owner yang sungguhan dan berwenang, serta jaring pengaman untuk hasil kerja AI: test, verifikasi, dan tanggung jawab manusia."
+    differ_title: "Di mana bedanya"
+    differ:
+      - "Cakupan. Panduan itu membahas penerapan AI di seluruh organisasi: assurance, hak keputusan, dan value stream. Proposal ini hanya empat praktik di dalam Sprint."
+      - "Sikap terhadap Scrum Guide. Panduan itu berpandangan bahwa Scrum bisa diubah (mutable), sedangkan Scrum Guide 2020 menganggapnya tidak bisa diubah (immutable). Proposal ini tidak mengubah apa pun di Scrum Guide. Ia hanya menambah di dalamnya, dan dicek kata demi kata."
+      - "Waktu yang terbebas. Proposal ini menyebut ke mana waktu itu sebaiknya dipakai: lebih banyak iterasi bersama pengguna di dalam Sprint yang panjangnya utuh. Itulah alasan proposal ini menolak memperpendek Sprint."
+  others_title: "Pendekatan era AI lainnya"
+  table_title: "Perbandingan dengan pendekatan era AI lainnya"
+  col_name: "Pendekatan"
+  col_answer: "Jawabannya atas kecepatan AI"
+  col_diff: "Di mana proposal ini berbeda"
+  rows:
+    - id: race
+      k: "RACE Programming"
+      by: "First Line Software"
+      answer: "Hilangkan ambiguitas sejak hulu. Team Principal memegang visi dan keputusan bisnis. Pit Wall memvalidasi dengan pelanggan dan menulis spesifikasi yang bisa dieksekusi, dalam Stint mingguan."
+      diff: "RACE memvalidasi sebelum build, lewat spesifikasi. Proposal ini memvalidasi sesudahnya: AI membangun begitu cepat sehingga cara yang lebih murah untuk menguji adalah menaruh software yang sudah jalan di depan pengguna, lalu membangun ulang. Keduanya menyerahkan keputusan bisnis kepada satu orang yang bertanggung jawab."
+    - id: aidlc
+      k: "AI-DLC"
+      by: "AWS"
+      answer: "Siklus yang lebih pendek. “Bolt” berdurasi hitungan jam atau hari menggantikan Sprint."
+      diff: "Berlawanan soal ritme. Proposal ini berargumen bahwa yang langka adalah iterasi bersama pengguna, jadi siklus yang lebih pendek hanya memuat lebih sedikit iterasi dan review kembali jadi obrolan soal jadwal. Pertahankan Sprint, lalu isi dengan iterasi bersama pengguna."
+    - id: quantum
+      k: "Quantum Agile"
+      by: "Codewave"
+      answer: "Loop SENSE, BUILD, dan REALIZE yang berjalan terus-menerus, dibangun di atas prinsip-prinsip organisasi."
+      diff: "Loop baru dengan istilah baru. Proposal ini membiarkan event, accountability, dan artifact Scrum apa adanya, lalu menambah empat praktik yang masing-masing dicocokkan dengan Scrum Guide."
+  note: >-
+    Ringkasan ini adalah pembacaan satu penulis atas materi publik tiap
+    pendekatan. Proposal ini bersifat independen, tidak didukung secara resmi
+    oleh para penulis yang disebut di sini.
+  sources: "Sumber"

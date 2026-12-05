@@ -348,3 +348,119 @@ layout: default
     {% include post-list.html lang=page.lang t=t limit=3 %}
   </div>
 </section>
+
+<section class="influence dark" id="influence">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">{{ t.influence.kicker }}</p>
+      <h2>{{ t.influence.title }}</h2>
+      <p class="sec-intro">{{ t.influence.intro }}</p>
+    </header>
+    <div class="cmp-wrap reveal">
+      <table class="cmp cmp-infl">
+        <caption>{{ t.influence.table_title }}</caption>
+        <thead>
+          <tr><th scope="col">{{ t.influence.col_from }}</th><th scope="col">{{ t.influence.col_takes }}</th><th scope="col">{{ t.influence.col_where }}</th></tr>
+        </thead>
+        <tbody>
+          {%- for r in t.influence.rows %}
+          <tr>
+            <th scope="row">{{ r.k }}<small>{{ r.by }}</small></th>
+            <td data-label="{{ t.influence.col_takes }}">{{ r.takes }}</td>
+            <td data-label="{{ t.influence.col_where }}"><a href="#{{ r.to }}">{{ r.where }}</a></td>
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="cmp-note reveal">{{ t.influence.note }}</p>
+    <div class="cmp-sources reveal">
+      <p class="cmp-sources-label">{{ t.influence.sources }}</p>
+      <ul>
+        {%- for s in site.data.sources.influence %}
+        <li>{% if s.url %}<a href="{{ s.url }}" rel="noopener">{{ s.label }}</a>{% else %}{{ s.label }}{% endif %}</li>
+        {%- endfor %}
+      </ul>
+      <p class="cmp-fine">{{ t.influence.cite_note }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="h2h paper" id="head-to-head">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">{{ t.h2h.kicker }}</p>
+      <h2>{{ t.h2h.title }}</h2>
+      <p class="sec-intro">{{ t.h2h.intro }}</p>
+    </header>
+
+    {%- assign sg = t.h2h.sg %}
+    <div class="sub sa">
+      <div class="sa-head reveal">
+        <h3>{{ sg.title }}</h3>
+        <p>{{ sg.lead }}</p>
+      </div>
+      <p class="cmp-sources-label reveal">{{ sg.takes_label }}</p>
+      <ol class="takes reveal">
+        {%- for tk in sg.takes %}
+        <li><b>{{ tk.lead }}</b> {{ tk.body }}</li>
+        {%- endfor %}
+      </ol>
+      <div class="sa-quotes reveal">
+        {%- for q in sg.quotes %}
+        <figure class="gq">
+          <blockquote lang="en" cite="{{ site.data.sources.sgep }}"><p>“{{ q.text }}”</p></blockquote>
+          {%- if q.gloss %}
+          <p class="gq-gloss"><span>{{ sg.gloss_label }}:</span> {{ q.gloss }}</p>
+          {%- endif %}
+          <figcaption><a href="{{ site.data.sources.sgep }}" rel="noopener">{{ sg.quote_source }}</a></figcaption>
+        </figure>
+        {%- endfor %}
+      </div>
+      <div class="vs reveal">
+        <article class="vs-col vs-agree">
+          <p class="vs-head"><i aria-hidden="true">✓</i>{{ sg.agree_title }}</p>
+          <ul>
+            {%- for a in sg.agree %}<li>{{ a }}</li>{%- endfor %}
+          </ul>
+        </article>
+        <article class="vs-col vs-differ">
+          <p class="vs-head"><i aria-hidden="true">≠</i>{{ sg.differ_title }}</p>
+          <ul>
+            {%- for d in sg.differ %}<li>{{ d }}</li>{%- endfor %}
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3 class="sub-title reveal">{{ t.h2h.others_title }}</h3>
+      <div class="cmp-wrap reveal">
+        <table class="cmp cmp-h2h">
+          <caption class="cmp-cap-hidden">{{ t.h2h.table_title }}</caption>
+          <thead>
+            <tr><th scope="col">{{ t.h2h.col_name }}</th><th scope="col">{{ t.h2h.col_answer }}</th><th scope="col">{{ t.h2h.col_diff }}</th></tr>
+          </thead>
+          <tbody>
+            {%- for r in t.h2h.rows %}
+            <tr>
+              <th scope="row"><a href="{{ site.data.sources[r.id] }}" rel="noopener">{{ r.k }}</a><small>{{ r.by }}</small></th>
+              <td data-label="{{ t.h2h.col_answer }}">{{ r.answer }}</td>
+              <td data-label="{{ t.h2h.col_diff }}">{{ r.diff }}</td>
+            </tr>
+            {%- endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="cmp-note reveal">{{ t.h2h.note }}</p>
+      <div class="cmp-sources reveal">
+        <p class="cmp-sources-label">{{ t.h2h.sources }}</p>
+        <ul>
+          {%- for s in site.data.sources.h2h %}
+          <li><a href="{{ s.url }}" rel="noopener">{{ s.label }}</a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
