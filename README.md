@@ -1,3 +1,8 @@
+> **⚠️ DEPRECATED. Do not push here.**
+> This repository is archived. The live site, **The AI-Era Scrum**, is built from
+> [AI-Era-Scrum/AI-Era-Scrum.github.io](https://github.com/AI-Era-Scrum/AI-Era-Scrum.github.io)
+> and served at <https://ai-era-scrum.github.io>. This copy is out of date.
+
 # Scrum: AI Addendum
 
 Website for the proposed "Scrum: AI Addendum", created by Ricky Saif and Ahmad Firdaus.
